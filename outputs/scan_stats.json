@@ -1,10 +1,11 @@
 {
   "date": "2026-12-02",
-  "runs": 2,
+  "runs": 3,
   "ok": 0,
   "errors": [
     "00:16 失败: Object of type bool is not JSON serializable",
-    "03:35 失败: Object of type bool is not JSON serializable"
+    "03:35 失败: Object of type bool is not JSON serializable",
+    "04:22 失败: Object of type bool is not JSON serializable"
   ],
   "pushed": 0
 }
