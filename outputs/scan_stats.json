@@ -1,12 +1,8 @@
 {
-  "date": "2026-12-04",
-  "runs": 5,
-  "ok": 2,
-  "errors": [
-    "02:47 失败: Object of type bool is not JSON serializable",
-    "04:10 失败: Object of type bool is not JSON serializable",
-    "06:21 失败: Object of type bool is not JSON serializable"
-  ],
+  "date": "2026-12-07",
+  "runs": 1,
+  "ok": 1,
+  "errors": [],
   "pushed": 0,
   "summary_sent": true
 }
